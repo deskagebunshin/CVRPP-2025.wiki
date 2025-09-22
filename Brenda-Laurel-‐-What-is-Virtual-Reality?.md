@@ -1,0 +1,1 @@
+link: https://blaurel.medium.com/what-is-virtual-reality-77b876d829ba
